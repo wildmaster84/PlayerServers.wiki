@@ -1,8 +1,8 @@
 **[« Back to PlayerServers Wiki](https://github.com/wildmaster84/PlayerServers/wiki)**
 
-### Installation
+### Installation »
 
-[B]0. If BungeeCord is in online mode, make sure BungeeCord & your Spigot servers are [setup correctly](https://www.spigotmc.org/wiki/bungeecord-installation/#post-installation) to get online-mode UUIDs! Spigot-side permissions, server ownership detection, and other UUID-based things will break otherwise![/B]
+### **If BungeeCord is in online mode, make sure BungeeCord & your Spigot servers are [setup correctly](https://www.spigotmc.org/wiki/bungeecord-installation/#post-installation) to get online-mode UUIDs! Spigot-side permissions, server ownership detection, and other UUID-based things will break otherwise!**
 
 1. **Put PlayerServers.jar into the BungeeCord plugins folder.**
 2. **[Symlink](http://stackoverflow.com/a/1951752) (recommended) OR copy PlayerServers.jar into all your existing Spigot server plugin folders.** (or at least to your hub/any servers you want people to be able to start PlayerServers from, use join/template GUIs, get bukkit permissions, etc).
