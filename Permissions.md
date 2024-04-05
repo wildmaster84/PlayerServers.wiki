@@ -1,4 +1,4 @@
-**[« Back to PlayerServers Wiki](https://www.spigotmc.org/wiki/playerservers/?noRedirect=1)**
+**[« Back to PlayerServers Wiki](https://github.com/wildmaster84/PlayerServers/wiki)**
 
 ### Bungee OR Bukkit Permissions
 
