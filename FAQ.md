@@ -24,7 +24,7 @@
   - When trying to get help, getting more details out of logs helps get the problem solved faster. Do this to ensure you're sending a detailed bug report:
     1. Run `/psa debug toggle` to toggle debug mode ON (Enabled). Debug mode prints a LOT more messages in your log, with information useful for finding issues.
     2. Do whatever isn't working as expected. (EX: If a server won't start or you can't join it, try to start or join that server).
-    3. Run `/psa debug` to output a debug report. **Post this report in the discussion thread or send this report to Absentee23.** Please use pastebin or similar.
+    3. Run `/psa debug` to output a debug report. **Post this report in the discussion thread or send this report to wildmaster84.**
     4. Run `/psa debug toggle` to toggle debug mode OFF (Disabled).
 
 - **Can I host bungee on one VPS, and players' servers on another?**
