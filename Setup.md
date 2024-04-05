@@ -16,7 +16,7 @@
 
 Done!
 
-### Optional steps & suggestions
+### Optional steps & suggestions »
 
 - **When updating spigot.jar or plugin .jars in the template folder KEEP THE NAME EXACTLY THE SAME.** I suggest removing version strings, etc from plugin file names, ie name them "Essentials.jar"
 - If you have something else running on port 5155 and are using the 'default' wrapper, be sure to change the `wrapper-control-port` setting in `config.yml`!
