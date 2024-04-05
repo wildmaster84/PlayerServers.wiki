@@ -1,7 +1,5 @@
+**[« Back to PlayerServers Wiki](https://github.com/wildmaster84/PlayerServers/wiki)**
 
-****[## « Back to PlayerServers Wiki]('https://www.spigotmc.org/wiki/playerservers/?noRedirect=1')**
-~~ ## -----------[S]-----------[S]-----------[S]----------~~[/S][/S][/S]
-## 
   # **PlayerServers API Usage and Info »**
 
 **[API JavaDocs]('http://cakemine.net/javadocs/PlayerServersAPI/')**
