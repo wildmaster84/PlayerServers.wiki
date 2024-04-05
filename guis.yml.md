@@ -1,16 +1,17 @@
 **[« Back to PlayerServers Wiki](https://www.spigotmc.org/wiki/playerservers/?noRedirect=1)**
 
-**GUI messages »
+**GUI messages »**
 
 guis.yml can be found in the BungeeCord PlayerServers plugin folder.**
 (ie bungee/plugins/PlayerServers/guis.yml)
 
-**NOTE: item-id MUST be a BUKKIT MATERIAL to ensure they work correctly. A full list of Bukkit Materials can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). **
+**NOTE**: item-id **MUST** be a **BUKKIT MATERIAL** to ensure they work correctly. A full list of Bukkit Materials can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html).
+
 item-id can be entered like so: material_name:dataValue. **ex: "wool:5"** would display Lime Wool. "wool" OR "wool:0" would show white wool.
 
 These can be edited while running, and reloaded with /psa reload.
 NOTE: changes may not fully take effect until individual player servers are restarted.
-Newly added values will AUTOMATICALLY be put in your guis.yml, no need to update it all the time!
+Newly added values will **AUTOMATICALLY** be put in your guis.yml, no need to update it all the time!
 
 ```yml
 go-back-item: stained_glass_pane:14
