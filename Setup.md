@@ -24,6 +24,7 @@ Done!
 - If you want to use **screen** as your server wrapper, ensure [screen](http://www.gnu.org/software/screen/) is installed with the commands below and set `wrapper` in `config.yml` to `'screen'`.
   - Debian/Ubuntu: run `sudo apt-get install screen`
   - CentOS/Fedora: run `sudo yum install screen`
+- For using the remote wrapper, launch it with java 8 via `java -jar wrapper.jar 5155 debug(optional)`
 - Edit `messages.yml` to your liking. (replace all "server" to "empire" for example, if you want to call PlayerServers "Empires")
 - Create multiple templates by copying the default template, customizing it, and modifying its `PlayerServers.yml`
 - If you want to store player servers in a place other than the PlayerServers plugin folder, edit the `servers-folder` option in the config BEFORE creating servers or you'll have to manually move them.
