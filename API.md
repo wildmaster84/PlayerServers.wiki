@@ -12,7 +12,7 @@
     <dependency>
         <groupId>net.cakemine</groupId>
         <artifactId>PlayerServers</artifactId>
-        <version>1.15.16-b8</version>
+        <version>2.1.0-b7</version>
         <scope>system</scope> 
         <systemPath>PATH/TO/PlayerServers.jar</systemPath>
     </dependency>
