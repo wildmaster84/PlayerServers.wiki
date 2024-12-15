@@ -20,7 +20,7 @@ Done!
 
 - **When updating spigot.jar or plugin .jars in the template folder KEEP THE NAME EXACTLY THE SAME.** I suggest removing version strings, etc from plugin file names, ie name them "Essentials.jar"
 - If you have something else running on port 5155 and are using the 'default' wrapper, be sure to change the `wrapper-control-port` setting in `config.yml`!
-- If you want to use the **default** server wrapper (aka PSWrapper.jar), you MUST use Java 8 or you will run into problems!
+- If you want to use the **default** server wrapper (aka PSWrapper.jar), you should use the Java version required for your Player Server!
 - If you want to use **screen** as your server wrapper, ensure [screen](http://www.gnu.org/software/screen/) is installed with the commands below and set `wrapper` in `config.yml` to `'screen'`.
   - Debian/Ubuntu: run `sudo apt-get install screen`
   - CentOS/Fedora: run `sudo yum install screen`
